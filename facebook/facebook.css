@@ -1,0 +1,134 @@
+body {
+    background-color: #d8cff5;
+    font-size: large;
+}
+
+img {
+    width: 400px;
+    margin-left: 550px;
+}
+
+.bo1 {
+    background-color: #08d01c;
+    border-color: #08d01c;
+    color: #ffffff;
+    width: 200px;
+    height: 36px;
+    border-radius: 10px;
+    font-size: large;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-style: solid;
+}
+
+.small {
+    text-align: center;
+    background-color: #ffffff;
+    width: 560px;
+    height: 100px;
+    margin-left: 450px;
+    border-radius: 10px 10px 0 0;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+.big {
+    background-color: #ffffff;
+    width: 520px;
+    height: 600px;
+    margin-left: 450px;
+    margin-top: 1px;
+    border-radius: 0 0 10px 10px;
+    padding: 20px;
+}
+
+.cat {
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    text-align: center;
+    border-style: solid;
+}
+
+.dog {
+    padding-left: 10px;
+    padding-right: 300px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+}
+
+.pig {
+    text-align: center;
+}
+
+input {
+    font-size: medium;
+}
+
+.og {
+    margin-left: 185px;
+}
+
+.gen_male {
+    display: inline-block;
+    width: 140px;
+    height: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+
+}
+
+.gen_fmale {
+     display: inline-block;
+    width: 140px;
+    height: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.gen_cut {
+    display: inline-block;
+    width: 140px;
+    height: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+}
+
+.lab {
+    font-size: smaller;
+}
+
+.dob_da select {
+    display: inline-block;
+    width: 150px;
+    height: 40px;
+    border-radius: 5px;
+    
+}
+
+.dob_mon select {
+    display: inline-block;
+    width: 150px;
+    height: 40px;
+    border-radius: 5px;
+    margin-right: 23px;
+    margin-left: 23px;
+}
+
+.dob_ye select {
+    width: 150px;
+    height: 40px;
+    border-radius: 5px;
+}

@@ -1,0 +1,92 @@
+/* General Body and Font Styles */
+*{
+  background-color: rgb(136, 131, 131);
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar Customizations */
+.navbar-brand {
+  font-weight: 600;
+}
+.sign{
+  font-size: 30px;
+}
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #007bff !important; 
+}
+
+/* Home Section (Hero) */
+#home {
+  padding-top: 80px; /* To account for the fixed navbar */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Profile Photo */
+.rounded-circle {
+  border: 4px solid #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.rounded-circle:hover {
+  transform: scale(1.05);
+}
+
+/* Section Headings */
+h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #343a40;
+}
+
+/* Skills Section */
+#skills .card {
+  border: 1px solid #e9ecef;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+#skills .card img {
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+#skills .card:hover img {
+  filter: grayscale(0%);
+}
+
+/* Contact Section */
+#contact a {
+  color: #343a40;
+  transition: color 0.3s ease;
+}
+
+#contact a:hover {
+  color: #007bff;
+}
+
+#contact .fa-envelope,
+#contact .fa-linkedin,
+#contact .fa-github {
+  transition: transform 0.3s ease;
+}
+
+#contact a:hover .fa-envelope,
+#contact a:hover .fa-linkedin,
+#contact a:hover .fa-github {
+  transform: scale(1.1);
+}
